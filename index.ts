@@ -606,7 +606,7 @@ async function main() {
     "search",
     {
       description:
-        "Performs intelligent search and provides comprehensive answers using local LLM via Ollama.",
+        "Answers a question using a local Ollama model's existing knowledge; does not search the web or files.",
       inputSchema: {
         query: z
           .string()
